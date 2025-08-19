@@ -1,0 +1,4 @@
+dotenv
+google-genai
+python-box
+tqdm
